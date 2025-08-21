@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes do Produto - Control+</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🎮 Control+</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="quemsomos.html">Quem Somos</a>
+      <a href="contato.html">Contato</a>
+      <a href="carrinho.html">🛒 Carrinho</a>
+      <a href="login.html">👤 Login</a>
+    </nav>
+    <input type="text" placeholder="Pesquisar...">
+    <button class="search-button" onclick="window.location.href='busca.html'"><i class="fas fa-search"></i></button>
+  </header>
+
+  <main>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> &gt; 
+      <a href="produtos.html">Produtos</a> &gt; 
+      <span>Controle Personalizado Galáxia</span>
+    </div>
+
+    <section class="produto-detalhe" style="background: linear-gradient(135deg, #4b0082, #9370db);">
+      <div class="produto-imagens">
+        <div class="imagem-principal">
+          <img src="ControleSpace.PNG.png" alt="Controle Galáxia" id="imagem-principal">
+        </div>
+        <div class="miniaturas">
+          <img src="ControleSpace.PNG.png" alt="Controle Galáxia - Vista 1" onclick="trocarImagem('ControleSpace.PNG.png')" class="ativa">
+          <img src="ControleKakashi.PNG.png" alt="Controle Galáxia - Vista 2" onclick="trocarImagem('ControleKakashi.PNG.png')">
+        </div>
+      </div>
+
+      <div class="produto-info">
+        <div class="badge-container">
+          <span class="badge">-15%</span>
+          <span class="badge">PROMOÇÃO</span>
+        </div>
+        <h1>Controle Personalizado Galáxia</h1>
+        <p class="categoria">Xbox Series X</p>
+        <div class="avaliacao">
+          <span class="estrelas">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </span>
+          <span class="num-avaliacoes">(32 avaliações)</span>
+        </div>
+
+        <div class="preco-container">
+          <p class="preco-antigo">De: <strike>R$ 699,90</strike></p>
+          <p class="preco-atual">Por: <span>R$ 598,71</span></p>
+          <p class="parcelas">em até 12x de R$ 49,89 sem juros</p>
+        </div>
+
+        <div class="opcoes">
+          <div class="opcao">
+            <label>Plataforma:</label>
+            <div class="opcoes-botoes">
+              <button class="opcao-btn ativo">Xbox Series X</button>
+              <button class="opcao-btn">PlayStation 5</button>
+              <button class="opcao-btn">Nintendo Switch</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="quantidade">
+          <label>Quantidade:</label>
+          <div class="quantidade-controle">
+            <button onclick="diminuirQuantidade()">-</button>
+            <input type="number" value="1" min="1" id="qtd">
+            <button onclick="aumentarQuantidade()">+</button>
+          </div>
+        </div>
+
+        <div class="acoes">
+          <button class="comprar-btn">COMPRAR AGORA</button>
+          <button class="carrinho-btn" onclick="window.location.href='carrinho.html'">ADICIONAR AO CARRINHO</button>
+          <button class="favorito-btn"><i class="far fa-heart"></i></button>
+        </div>
+
+        <div class="entrega">
+          <i class="fas fa-truck"></i>
+          <div>
+            <p><strong>Entrega:</strong> Calcule o frete</p>
+            <div class="frete-calculo">
+              <input type="text" placeholder="Digite seu CEP">
+              <button>Calcular</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="produto-detalhes-tabs">
+      <div class="tabs">
+        <button class="tab-btn ativo" onclick="abrirTab('descricao')">Descrição</button>
+        <button class="tab-btn" onclick="abrirTab('especificacoes')">Especificações</button>
+        <button class="tab-btn" onclick="abrirTab('avaliacoes')">Avaliações</button>
+      </div>
+
+      <div id="descricao" class="tab-conteudo ativo">
+        <h2>Descrição do Produto</h2>
+        <p>O Controle Personalizado Galáxia para Xbox Series X é a escolha perfeita para os gamers que buscam estilo e desempenho. Com seu design exclusivo inspirado no cosmos, este controle não apenas se destaca visualmente, mas também oferece uma experiência de jogo superior.</p>
+        
+        <p>Cada controle é meticulosamente personalizado à mão, garantindo um acabamento de alta qualidade e atenção aos detalhes. A pintura especial com efeito galáxia é protegida por uma camada de verniz resistente, que preserva a beleza do design mesmo após uso intenso.</p>
+        
+        <p>Além da estética impressionante, este controle mantém todas as funcionalidades originais do Xbox Series X, incluindo feedback tátil, gatilhos adaptáveis e conectividade sem fio de baixa latência.</p>
+
+        <h3>Destaques:</h3>
+        <ul>
+          <li>Design exclusivo com tema espacial</li>
+          <li>Pintura personalizada de alta durabilidade</li>
+          <li>Compatível com Xbox Series X/S e PC</li>
+          <li>Mantém todas as funcionalidades originais</li>
+          <li>Garantia de 6 meses contra defeitos de fabricação</li>
+        </ul>
+      </div>
+
+      <div id="especificacoes" class="tab-conteudo">
+        <h2>Especificações Técnicas</h2>
+        <table class="especificacoes-tabela">
+          <tr>
+            <td><strong>Compatibilidade:</strong></td>
+            <td>Xbox Series X/S, PC (Windows 10/11)</td>
+          </tr>
+          <tr>
+            <td><strong>Conectividade:</strong></td>
+            <td>Bluetooth, USB-C</td>
+          </tr>
+          <tr>
+            <td><strong>Bateria:</strong></td>
+            <td>Recarregável, até 40 horas de uso</td>
+          </tr>
+          <tr>
+            <td><strong>Peso:</strong></td>
+            <td>287g</td>
+          </tr>
+          <tr>
+            <td><strong>Dimensões:</strong></td>
+            <td>178mm x 117mm x 63mm</td>
+          </tr>
+          <tr>
+            <td><strong>Recursos:</strong></td>
+            <td>Feedback tátil, gatilhos adaptáveis, entrada para headset</td>
+          </tr>
+          <tr>
+            <td><strong>Conteúdo da embalagem:</strong></td>
+            <td>1x Controle personalizado, 1x Cabo USB-C, Manual do usuário</td>
+          </tr>
+          <tr>
+            <td><strong>Garantia:</strong></td>
+            <td>6 meses</td>
+          </tr>
+        </table>
+      </div>
+
+      <div id="avaliacoes" class="tab-conteudo">
+        <h2>Avaliações dos Clientes</h2>
+        <div class="resumo-avaliacoes">
+          <div class="media-avaliacoes">
+            <span class="nota">4.5</span>
+            <div class="estrelas">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <span>32 avaliações</span>
+          </div>
+          <div class="distribuicao">
+            <div class="barra">
+              <span>5 estrelas</span>
+              <div class="progresso"><div style="width: 70%"></div></div>
+              <span>70%</span>
+            </div>
+            <div class="barra">
+              <span>4 estrelas</span>
+              <div class="progresso"><div style="width: 20%"></div></div>
+              <span>20%</span>
+            </div>
+            <div class="barra">
+              <span>3 estrelas</span>
+              <div class="progresso"><div style="width: 5%"></div></div>
+              <span>5%</span>
+            </div>
+            <div class="barra">
+              <span>2 estrelas</span>
+              <div class="progresso"><div style="width: 3%"></div></div>
+              <span>3%</span>
+            </div>
+            <div class="barra">
+              <span>1 estrela</span>
+              <div class="progresso"><div style="width: 2%"></div></div>
+              <span>2%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="comentarios">
+          <div class="comentario">
+            <div class="usuario">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Usuário">
+              <div>
+                <h4>Carlos Silva</h4>
+                <div class="estrelas">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <span class="data">12/10/2023</span>
+              </div>
+            </div>
+            <p>Controle incrível! O design é ainda mais bonito pessoalmente e a qualidade de construção é excelente. Recomendo muito para quem quer um controle diferenciado.</p>
+          </div>
+
+          <div class="comentario">
+            <div class="usuario">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Usuário">
+              <div>
+                <h4>Ana Beatriz</h4>
+                <div class="estrelas">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="far fa-star"></i>
+                </div>
+                <span class="data">28/09/2023</span>
+              </div>
+            </div>
+            <p>Comprei para presentear meu namorado e ele adorou! O controle é lindo e funciona perfeitamente. A entrega foi rápida também.</p>
+          </div>
+
+          <button class="ver-mais">Ver mais avaliações</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="produtos-relacionados">
+      <h2>Produtos Relacionados</h2>
+      <div class="produtos-grid">
+        <div class="produto" onclick="window.location.href='produto.html'">
+          <img src="ControleKakashi.PNG.png" alt="Controle Anime">
+          <h3>Controle Personalizado Anime</h3>
+          <p class="categoria">PlayStation 5</p>
+          <p class="preco-atual"><b>R$ 598,71</b></p>
+          <div class="produto-btns">
+            <button class="ver-btn" onclick="window.location.href='produto.html'">VER DETALHES</button>
+            <button class="add-btn" onclick="window.location.href='carrinho.html'">COMPRAR</button>
+          </div>
+        </div>
+
+        <div class="produto" onclick="window.location.href='produto.html'">
+          <img src="ControleSpace.PNG.png" alt="Controle Neon">
+          <h3>Controle Personalizado Neon</h3>
+          <p class="categoria">Xbox Series X</p>
+          <p class="preco-atual"><b>R$ 549,90</b></p>
+          <div class="produto-btns">
+            <button class="ver-btn" onclick="window.location.href='produto.html'">VER DETALHES</button>
+            <button class="add-btn" onclick="window.location.href='carrinho.html'">COMPRAR</button>
+          </div>
+        </div>
+
+        <div class="produto" onclick="window.location.href='produto.html'">
+          <img src="ControleKakashi.PNG.png" alt="Controle Retro">
+          <h3>Controle Personalizado Retro</h3>
+          <p class="categoria">PlayStation 5</p>
+          <p class="preco-atual"><b>R$ 579,90</b></p>
+          <div class="produto-btns">
+            <button class="ver-btn" onclick="window.location.href='produto.html'">VER DETALHES</button>
+            <button class="add-btn" onclick="window.location.href='carrinho.html'">COMPRAR</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Control+</h3>
+        <p>Transformando sua experiência de jogo desde 2023</p>
+      </div>
+      <div class="footer-section">
+        <h3>Contato</h3>
+        <p><i class="fas fa-phone"></i> WhatsApp: (99) 99922-3253</p>
+        <p><i class="fas fa-envelope"></i> contato@controlmais.com.br</p>
+      </div>
+      <div class="footer-section">
+        <h3>Redes Sociais</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+          <a href="#"><i class="fab fa-tiktok"></i> TikTok</a>
+          <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2023 Control+ | Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <style>
+    .breadcrumb {
+      padding: 15px 0;
+      font-size: 0.9rem;
+    }
+
+    .breadcrumb a {
+      color: #4169e1;
+      text-decoration: none;
+    }
+
+    .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .produto-detalhe {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-bottom: 40px;
+      background: rgba(0,0,0,0.2);
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .produto-imagens {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .imagem-principal {
+      background-color: rgba(0,0,0,0.1);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .imagem-principal img {
+      max-width: 100%;
+      height: auto;
+      max-height: 400px;
+    }
+
+    .miniaturas {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .miniaturas img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 5px;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.3s ease;
+    }
+
+    .miniaturas img.ativa,
+    .miniaturas img:hover {
+      border-color: #4169e1;
+      transform: scale(1.05);
+    }
+
+    .produto-info {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .badge-container {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 10px;
+      background-color: #4169e1;
+      color: #f0f8ff;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    .avaliacao {
+      margin: 10px 0 20px;
+      display: flex;
+      align-items: center;
+    }
+
+    .estrelas {
+      color: #ffc107;
+      margin-right: 10px;
+    }
+
+    .num-avaliacoes {
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    .preco-container {
+      margin: 20px 0;
+      padding: 15px;
+      background-color: rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    .preco-antigo {
+      color: #aaa;
+      font-size: 0.9rem;
+      margin-bottom: 5px;
+    }
+
+    .preco-atual {
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .preco-atual span {
+      color: #4169e1;
+    }
+
+    .parcelas {
+      font-size: 0.9rem;
+    }
+
+    .opcoes {
+      margin: 20px 0;
+    }
+
+    .opcao {
+      margin-bottom: 15px;
+    }
+
+    .opcao label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    .opcoes-botoes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .opcao-btn {
+      padding: 8px 15px;
+      background-color: transparent;
+      border: 1px solid #4169e1;
+      color: #f0f8ff;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .opcao-btn:hover,
+    .opcao-btn.ativo {
+      background-color: #4169e1;
+      color: #f0f8ff;
+    }
+
+    .quantidade {
+      margin: 20px 0;
+    }
+
+    .quantidade label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    .quantidade-controle {
+      display: flex;
+      align-items: center;
+      max-width: 150px;
+    }
+
+    .quantidade-controle button {
+      width: 40px;
+      height: 40px;
+      background-color: #4169e1;
+      color: #f0f8ff;
+      border: none;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .quantidade-controle button:hover {
+      background-color: #1e90ff;
+    }
+
+    .quantidade-controle input {
+      width: 60px;
+      height: 40px;
+      text-align: center;
+      border: 1px solid #4169e1;
+      background-color: rgba(0,0,0,0.1);
+      color: #f0f8ff;
+    }
+
+    .acoes {
+      display: flex;
+      gap: 10px;
+      margin: 25px 0;
+    }
+
+    .comprar-btn, .carrinho-btn {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .comprar-btn {
+      background-color: #4169e1;
+      color: #f0f8ff;
+      flex: 2;
+    }
+
+    .comprar-btn:hover {
+      background-color: #1e90ff;
+    }
+
+    .carrinho-btn {
+      background-color: rgba(65, 105, 225, 0.2);
+      color: #f0f8ff;
+      border: 1px solid #4169e1;
+      flex: 2;
+    }
+
+    .carrinho-btn:hover {
+      background-color: rgba(65, 105, 225, 0.4);
+    }
+
+    .favorito-btn {
+      width: 45px;
+      height: 45px;
+      background-color: transparent;
+      border: 1px solid #4169e1;
+      color: #f0f8ff;
+      border-radius: 5px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .favorito-btn:hover {
+      background-color: rgba(65, 105, 225, 0.2);
+      color: #ff6b6b;
+    }
+
+    .entrega {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin: 20px 0;
+      padding: 15px;
+      background-color: rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    .entrega i {
+      font-size: 1.5rem;
+      color: #4169e1;
+    }
+
+    .frete-calculo {
+      display: flex;
+      margin-top: 8px;
+      gap: 10px;
+    }
+
+    .frete-calculo input {
+      flex: 1;
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+      background-color: rgba(0,0,0,0.2);
+      color: #f0f8ff;
+    }
+
+    .frete-calculo button {
+      padding: 8px 15px;
+      background-color: #4169e1;
+      color: #f0f8ff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .frete-calculo button:hover {
+      background-color: #1e90ff;
+    }
+
+    .produto-detalhes-tabs {
+      margin: 40px 0;
+    }
+
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      padding: 10px 20px;
+      background-color: transparent;
+      border: none;
+      color: #f0f8ff;
+      cursor: pointer;
+      font-size: 1rem;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    .tab-btn:after {
+      content: '';
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 0;
+      height: 3px;
+      background-color: #4169e1;
+      transition: all 0.3s ease;
+    }
+
+    .tab-btn.ativo,
+    .tab-btn:hover {
+      color: #4169e1;
+    }
+
+    .tab-btn.ativo:after,
+    .tab-btn:hover:after {
+      width: 100%;
+    }
+
+    .tab-conteudo {
+      display: none;
+      padding: 20px;
+      background-color: rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    .tab-conteudo.ativo {
+      display: block;
+    }
+
+    .tab-conteudo h2 {
+      margin-bottom: 20px;
+      color: #4169e1;
+    }
+
+    .tab-conteudo p {
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .tab-conteudo h3 {
+      margin: 20px 0 10px;
+    }
+
+    .tab-conteudo ul {
+      padding-left: 20px;
+      margin-bottom: 20px;
+    }
+
+    .tab-conteudo ul li {
+      margin-bottom: 8px;
+    }
+
+    .especificacoes-tabela {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .especificacoes-tabela tr {
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .especificacoes-tabela tr:last-child {
+      border-bottom: none;
+    }
+
+    .especificacoes-tabela td {
+      padding: 12px 10px;
+    }
+
+    .especificacoes-tabela td:first-child {
+      width: 30%;
+    }
+
+    .resumo-avaliacoes {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+
+    .media-avaliacoes {
+      text-align: center;
+    }
+
+    .media-avaliacoes .nota {
+      font-size: 3rem;
+      font-weight: bold;
+      color: #4169e1;
+    }
+
+    .distribuicao {
+      flex: 1;
+    }
+
+    .barra {
+      display: flex;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .barra span:first-child {
+      width: 80px;
+    }
+
+    .barra span:last-child {
+      width: 40px;
+      text-align: right;
+    }
+
+    .progresso {
+      flex: 1;
+      height: 8px;
+      background-color: rgba(255,255,255,0.1);
+      border-radius: 4px;
+      overflow: hidden;
+      margin: 0 10px;
+    }
+
+    .progresso div {
+      height: 100%;
+      background-color: #4169e1;
+    }
+
+    .comentarios {
+      margin-top: 30px;
+    }
+
+    .comentario {
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .usuario {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .usuario img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-right: 15px;
+    }
+
+    .usuario h4 {
+      margin: 0 0 5px;
+    }
+
+    .data {
+      font-size: 0.8rem;
+      color: #aaa;
+    }
+
+    .ver-mais {
+      display: block;
+      width: 200px;
+      margin: 20px auto;
+      padding: 10px;
+      background-color: transparent;
+      border: 1px solid #4169e1;
+      color: #f0f8ff;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .ver-mais:hover {
+      background-color: rgba(65, 105, 225, 0.2);
+    }
+
+    .produtos-relacionados {
+      margin: 40px 0;
+    }
+
+    .produtos-relacionados h2 {
+      margin-bottom: 20px;
+      color: #4169e1;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .produto-detalhe {
+        flex-direction: column;
+      }
+
+      .resumo-avaliacoes {
+        flex-direction: column;
+      }
+
+      .acoes {
+        flex-direction: column;
+      }
+
+      .tabs {
+        overflow-x: auto;
+        white-space: nowrap;
+      }
+    }
+  </style>
+
+  <script>
+    function trocarImagem(src) {
+      document.getElementById('imagem-principal').src = src;
+      
+      // Atualiza a classe ativa nas miniaturas
+      const miniaturas = document.querySelectorAll('.miniaturas img');
+      miniaturas.forEach(img => {
+        if (img.getAttribute('src') === src) {
+          img.classList.add('ativa');
+        } else {
+          img.classList.remove('ativa');
+        }
+      });
+    }
+
+    function abrirTab(id) {
+      // Esconde todos os conteúdos
+      const conteudos = document.querySelectorAll('.tab-conteudo');
+      conteudos.forEach(conteudo => {
+        conteudo.classList.remove('ativo');
+      });
+
+      // Remove a classe ativo de todos os botões
+      const botoes = document.querySelectorAll('.tab-btn');
+      botoes.forEach(botao => {
+        botao.classList.remove('ativo');
+      });
+
+      // Mostra o conteúdo selecionado
+      document.getElementById(id).classList.add('ativo');
+      
+      // Adiciona a classe ativo ao botão clicado
+      event.currentTarget.classList.add('ativo');
+    }
+
+    function diminuirQuantidade() {
+      const input = document.getElementById('qtd');
+      if (input.value > 1) {
+        input.value = parseInt(input.value) - 1;
+      }
+    }
+
+    function aumentarQuantidade() {
+      const input = document.getElementById('qtd');
+      input.value = parseInt(input.value) + 1;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+ .produtos-hero {
+      padding: 40px 20px;
+      margin-bottom: 30px;
+      background: linear-gradient(rgba(106, 13, 173, 0.8), rgba(0, 0, 205, 0.8)), url('https://images.unsplash.com/photo-1580327344181-c1163234e5a0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80');
+      background-size: cover;
+      background-position: center;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .separator {
+      width: 80px;
+      height: 4px;
+      background-color: #f0f8ff;
+      margin: 15px auto;
+    }
+
+    .filtros {
+      margin-bottom: 30px;
+    }
+
+    .filtro-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      padding: 15px;
+      background: rgba(0,0,0,0.2);
+      border-radius: 10px;
+    }
+
+    .filtro-container label {
+      margin-right: 5px;
+    }
+
+    .filtro-container select {
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+      background-color: #f0f8ff;
+      color: #333;
+    }
+
+    .filtro-btn {
+      padding: 8px 15px;
+      background-color: #4169e1;
+      color: #f0f8ff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .filtro-btn:hover {
+      background-color: #1e90ff;
+    }
+
+    .produtos-section {
+      margin-bottom: 40px;
+    }
+
+    .produto {
+      cursor: pointer;
+    }
+
+    .categoria {
+      color: #aaa;
+      font-size: 0.9rem;
+      margin-bottom: 5px;
+    }
+
+    .produto-btns {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .ver-btn, .add-btn {
+      flex: 1;
+      padding: 8px 5px;
+      font-size: 0.8rem;
+    }
+
+    .ver-btn {
+      background-color: transparent;
+      border: 1px solid #4169e1;
+      color: #f0f8ff;
+    }
+
+    .ver-btn:hover {
+      background-color: rgba(65, 105, 225, 0.2);
+    }
+
+    .paginacao {
+      margin: 30px 0;
+    }
+
+    .paginas {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .pagina, .proxima {
+      display: inline-block;
+      padding: 8px 12px;
+      background-color: rgba(0,0,0,0.2);
+      color: #f0f8ff;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+    }
+
+    .pagina:hover, .proxima:hover {
+      background-color: rgba(65, 105, 225, 0.5);
+    }
+
+    .pagina.ativa {
+      background-color: #4169e1;
+      font-weight: bold;
+    }
